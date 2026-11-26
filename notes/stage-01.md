@@ -10,7 +10,7 @@ The drone arrived. Before changing anything, I connected it to the development C
 
 | Command | Saved as |
 |---|---|
-| `version` | `configs/betaflight/version_status.txt` |
+| `version` | `configs/betaflight/version.txt` |
 | `status` | `configs/betaflight/status.txt` |
 | `diff all` | `configs/betaflight/factory_diff.txt` |
 | `dump all` | `configs/betaflight/factory_dump.txt` |
@@ -49,7 +49,7 @@ So my own `BETAFPVG473_V2` build (2026.12.0 development build, not a release) sh
 1. Download BetaFPV's fallback firmware first, so I can go back if my build doesn't work.
 2. Take the props off.
 3. Flash my `BETAFPVG473_V2` build.
-4. Run `status` and check that it reports `GYRO=BMI270`.
+4. Run `status` and check that it reports `GYRO: (1) BMI270`.
 5. Paste `configs/betaflight/factory_diff.txt` into the CLI. It restores `align_board_yaw = -135`, the AUX modes, VTX table and tuning.
 6. On the Setup tab, confirm the 3D model follows the drone when I tilt and turn it.
 

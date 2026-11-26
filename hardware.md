@@ -17,9 +17,42 @@ Flight controller board revision: the factory firmware identifies as `BETAFPVG47
 |---|---|---|---|
 | Betaflight (FC) | 2026.6.0-alpha, commit `e92c10887`, built May 15 2026 (Cloud Build) | as shipped | |
 | Bluejay (ESC) | not yet recorded | as shipped | |
-| ExpressLRS receiver | not yet recorded | as shipped | |
-| EdgeTX (Pocket) | not yet recorded | as shipped | |
-| ExpressLRS transmitter (Pocket) | not yet recorded | as shipped | |
+| ExpressLRS receiver | `BFPV AIO 2G4RX` (name shown by the radio), version not yet recorded | as shipped | |
+| EdgeTX (Pocket) | RadioMaster factory build `RMFactory`, built 2023-07-27 | as shipped (not updated yet) | |
+| ExpressLRS transmitter (Pocket internal module) | 3.3.1 ISM2G4, commit `e051b8` | as shipped | |
+
+## Radio link
+
+Recorded 2026-11-25, when the RadioMaster Pocket arrived and was paired with the drone. See [`notes/stage-04.md`](notes/stage-04.md).
+
+### Receiver settings
+
+As shown on the ELRS Lua script's "Other Devices" page:
+
+| Setting | Value |
+|---|---|
+| Protocol | CRSF |
+| Bind Storage | Persistent |
+| Model Id | Off |
+| Tlm Power | 10mW |
+
+No binding phrase is set.
+
+### Radio models on the Pocket
+
+| Slot | Name |
+|---|---|
+| 01 | POCKET |
+| 02 | FPV DRONE |
+| 03 | DELTA |
+| 04 | HELI |
+
+The link worked on `FPV DRONE`.
+
+### Stick check (Betaflight Receiver tab)
+
+Roll, pitch, yaw and throttle are all on the correct sticks, and all increase toward up/right.
+Range is about 988 to 2012, with centre about 1500.
 
 ## Builds not yet flashed
 

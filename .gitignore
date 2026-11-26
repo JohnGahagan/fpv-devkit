@@ -1,2 +1,36 @@
+# Firmware build output
+obj/
+build/
+*.hex
+*.bin
+*.elf
+
+# ExpressLRS local build settings
+user_defines.txt
+
+# Raw flight logs (commit only selected logs, with notes)
+logs/raw/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Python
 .venv/
+venv/
 __pycache__/
+*.pyc
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -21,7 +21,7 @@ Firmware versions as shipped, and after each change, are recorded in [`hardware.
 - [ ] **1. Tour the flight controller:** Configurator tabs, UARTs, CLI *(in progress: factory config captured, see [`notes/stage-01.md`](notes/stage-01.md))*
 - [ ] **2. Flash:** release build, then my own build with a visible change
 - [ ] **3. Motors and ESCs:** DShot, Bluejay, RPM filtering
-- [ ] **4. Radio and link:** EdgeTX models, ExpressLRS binding and settings, CRSF, failsafe
+- [ ] **4. Radio and link:** EdgeTX models, ExpressLRS binding and settings, CRSF, failsafe *(in progress: radio bound and sticks checked, see [`notes/stage-04.md`](notes/stage-04.md))*
 - [ ] **5. Fly and log:** Blackbox logs, PID and filter tuning
 - [ ] **6. Read the code:** Betaflight main loop; a Python script that talks MSP to the drone
 - [ ] **7. Embedded C:** STM32 dev board, my own filter and PID loop
